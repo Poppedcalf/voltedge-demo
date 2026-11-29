@@ -1,555 +1,322 @@
-<!DOCTYPE html>
-<html lang="en">
+<!doctype html>
+<html lang="en-GB">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>VoltEdge Energy | Solar, Backup Power &amp; Electrical Solutions (Concept)</title>
-  <meta name="description" content="Concept website for VoltEdge Energy, a fictional Zimbabwean solar and backup power company. Explore solutions and request a quotation. Designed by Local Edge.">
-  <meta name="theme-color" content="#0F2A1E">
-
-  <!-- Social sharing. To enable an og:image, add an absolute URL once the site is live:
-       <meta property="og:image" content="https://YOUR-USERNAME.github.io/YOUR-REPO/assets/solar-hero-1280.jpg"> -->
-  <meta property="og:type" content="website">
-  <meta property="og:title" content="VoltEdge Energy | Concept website by Local Edge">
-  <meta property="og:description" content="A fictional solar and backup power brand, designed by Local Edge to demonstrate a conversion-focused service website.">
-  <meta name="twitter:card" content="summary_large_image">
-
-  <!-- Favicon (inline, no extra file) -->
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230F2A1E'/%3E%3Cpath fill='%23E8A93A' d='M18.5 4 8 18.4h6.6L13 28l11-14.6h-6.4z'/%3E%3C/svg%3E">
-
-  <!-- Fonts: display + body, with system fallbacks defined in style.css -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700;800&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
-
-  <!-- Prioritise the hero photograph -->
-  <link rel="preload" as="image" href="assets/solar-hero-1280.jpg"
-        imagesrcset="assets/solar-hero-800.jpg 800w, assets/solar-hero-1280.jpg 1280w, assets/solar-hero-1800.jpg 1800w"
-        imagesizes="(min-width: 900px) 64vw, 100vw">
-
-  <script>document.documentElement.classList.add('js');</script>
-  <link rel="stylesheet" href="style.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>VoltEdge Energy — Concept by Local Edge</title>
+<meta name="description" content="VoltEdge Energy is a fictional solar and backup-power brand created by Local Edge, with a 'What must stay on?' calculator that turns appliances and outage hours into an estimated inverter, battery and solar size. A design and enquiry study, not a real company.">
+<meta name="robots" content="noindex, follow">
+<link rel="canonical" href="https://local-edge.localedge.workers.dev/studio/voltedge/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Local Edge">
+<meta property="og:title" content="VoltEdge Energy — Concept by Local Edge">
+<meta property="og:description" content="A fictional solar and backup-power brand with a calculator that estimates inverter, battery and solar size from what must stay on.">
+<meta property="og:url" content="https://poppedcalf.github.io/voltedge-demo/">
+<meta property="og:image" content="https://poppedcalf.github.io/voltedge-demo/assets/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="VoltEdge Energy, a fictional energy concept by Local Edge: a blueprint-style diagram linking solar panels, an inverter, a battery and household loads.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#15171C">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/space-grotesk.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/atkinson-hyperlegible-next.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/css/style.css?v=1">
+<script>document.documentElement.classList.add('js')</script>
 </head>
 <body>
+<a class="skip" href="#main">Skip to content</a>
+<aside aria-label="Concept notice"><div class="le-concept-bar" role="note"><span class="le-concept-bar__tag">Concept by Local Edge</span><span class="le-concept-bar__text">A fictional business created to demonstrate design and enquiry thinking. Not a real company; no quotes or installations are offered.</span><a class="le-concept-bar__link" href="https://local-edge.localedge.workers.dev/work/">Back to Local Edge work</a></div></aside>
 
-  <!-- Inline icon sprite -->
-  <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
-    <symbol id="ve-mark" viewBox="0 0 32 32">
-      <rect width="32" height="32" rx="7" fill="#1C4B37"/>
-      <path fill="#E8A93A" d="M18.5 4 8 18.4h6.6L13 28l11-14.6h-6.4z"/>
-    </symbol>
-    <symbol id="i-arrow" viewBox="0 0 24 24">
-      <path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M13 6l6 6-6 6"/>
-    </symbol>
-  </svg>
+<header class="site-head">
+  <div class="wrap head-row">
+    <a class="brand" href="#top" aria-label="VoltEdge Energy, back to top">
+      <svg class="brand-mark" viewBox="0 0 40 40" aria-hidden="true"><rect x="2" y="2" width="36" height="36" rx="8" fill="#FFE14D"/><path d="M22 6L10 23h9l-2 11 13-18h-9z" fill="#15171C"/></svg>
+      <span class="brand-word">VoltEdge<small>Energy</small></span>
+    </a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+    <nav class="site-nav" id="site-nav" aria-label="Main">
+      <a href="#solutions">Solutions</a>
+      <a href="#calculator">Backup calculator</a>
+      <a href="#services">Services</a>
+      <a href="#approach">Approach</a>
+      <a href="#faq">FAQs</a>
+      <a class="nav-cta" href="#quote">Request a quote</a>
+    </nav>
+  </div>
+</header>
 
-  <a class="skip-link" href="#main">Skip to main content</a>
-
-  <!-- ============ NAVIGATION ============ -->
-  <header class="site-header" id="site-header">
-    <div class="container nav">
-      <a class="wordmark" href="#top" aria-label="VoltEdge Energy, back to top">
-        <svg class="wordmark__mark" width="36" height="36" aria-hidden="true" focusable="false"><use href="#ve-mark"/></svg>
-        <span class="wordmark__text">VoltEdge<small>Energy</small></span>
-      </a>
-
-      <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="primary-nav">
-        <span class="sr-only" data-toggle-label>Open menu</span>
-        <span class="nav__bars" aria-hidden="true"></span>
-      </button>
-
-      <nav class="nav__menu" id="primary-nav" aria-label="Primary">
-        <ul class="nav__list">
-          <li><a href="#solutions">Solutions</a></li>
-          <li><a href="#services">Services</a></li>
-          <li><a href="#approach">Our approach</a></li>
-          <li><a href="#projects">Projects</a></li>
-          <li><a href="#faqs">FAQs</a></li>
-        </ul>
-        <a class="btn btn--primary btn--sm nav__cta" href="#quote">Request a Quote</a>
-      </nav>
+<main id="main">
+<section class="hero" id="top" aria-labelledby="hero-title">
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
+      <p class="tag-mono">Solar · Backup power · Electrical solutions</p>
+      <h1 id="hero-title">Reliable energy, designed around <span class="hi">what must stay on.</span></h1>
+      <p class="lead">Explore solar and backup power options shaped around your property, your energy needs and your budget. Start with the calculator: it shows what your essentials would need.</p>
+      <div class="actions">
+        <a class="btn btn-volt" href="#calculator">Start the backup calculator</a>
+        <a class="btn btn-line" href="#quote">Request a quote</a>
+      </div>
+      <p class="looking"><span>Looking for:</span> <a href="#solutions">Residential</a> <a href="#solutions">Commercial</a> <a href="#calculator">Backup power</a></p>
     </div>
-  </header>
+    <figure class="hero-art">
+      <svg viewBox="0 0 560 460" role="img" aria-labelledby="schem-title">
+        <title id="schem-title">Diagram: solar panels and the grid feed an inverter, which charges a battery and powers essential loads</title>
+        <g class="grid-lines"><path d="M0 40H560M0 100H560M0 160H560M0 220H560M0 280H560M0 340H560M0 400H560M40 0V460M120 0V460M200 0V460M280 0V460M360 0V460M440 0V460M520 0V460"/></g>
+        <g class="node"><path d="M40 52l120-20 24 64-120 20z"/><path d="M70 47l24 63M100 42l24 63M130 37l24 63M52 80l120-20" class="fine"/><text x="22" y="140">PV ARRAY</text></g>
+        <g class="node"><rect x="380" y="40" width="120" height="70" rx="6"/><path d="M400 64h24M400 78h40M400 92h30" class="fine"/><circle cx="476" cy="75" r="14" class="fine"/><path d="M468 75h16M476 67v16" class="fine"/><text x="392" y="30">GRID SUPPLY</text></g>
+        <g class="node node--main"><rect x="210" y="190" width="140" height="96" rx="8"/><path d="M240 238c10-16 20-16 30 0s20 16 30 0" class="fine"/><text x="236" y="310">INVERTER</text></g>
+        <g class="node"><rect x="60" y="330" width="130" height="78" rx="6"/><path d="M76 350h98M76 370h98M76 390h60" class="fine"/><rect x="190" y="356" width="10" height="26" class="fine"/><text x="84" y="432">BATTERY</text></g>
+        <g class="node"><path d="M400 340l50-40 50 40v70H400z"/><path d="M432 410v-34h36v34" class="fine"/><text x="386" y="440">ESSENTIAL LOADS</text></g>
+        <g class="wires"><path d="M112 118v40h98v52"/><path d="M440 110v50h-90v50"/><path d="M210 268h-85v62"/><path d="M350 268h100v32"/></g>
+        <g class="current"><path d="M112 118v40h98v52"/><path d="M440 110v50h-90v50"/><path d="M210 268h-85v62"/><path d="M350 268h100v32"/></g>
+        <g class="dots"><circle cx="112" cy="158" r="4"/><circle cx="440" cy="160" r="4"/><circle cx="125" cy="268" r="4"/><circle cx="450" cy="268" r="4"/></g>
+      </svg>
+      <figcaption class="mono-cap">Fig. 1 · Hybrid backup system, simplified</figcaption>
+    </figure>
+  </div>
+</section>
 
-  <main id="main">
+<section class="section" id="problem" aria-labelledby="problem-title">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="tag-mono">The starting point</p>
+      <h2 id="problem-title">Most energy decisions start with a problem, not a product.</h2>
+      <p class="lead">Before choosing panels, inverters or batteries, most customers are trying to answer a simpler question: what do we need our power to do?</p>
+    </div>
+    <div class="problems">
+      <article class="problem" data-reveal><span class="num">01</span><h3>Power that can't be relied on</h3><p>Interruptions to supply affect work, study and household routines. Many customers begin by asking how to keep the essentials running.</p></article>
+      <article class="problem" data-reveal style="--d:.06s"><span class="num">02</span><h3>A need for backup power</h3><p>Some properties need continuity during outages more than they need to generate large amounts of electricity. The answer depends on what has to stay on.</p></article>
+      <article class="problem" data-reveal style="--d:.12s"><span class="num">03</span><h3>Different energy requirements</h3><p>A household and a workshop use power very differently. Understanding daily use and future plans comes before choosing equipment.</p></article>
+      <article class="problem" data-reveal style="--d:.18s"><span class="num">04</span><h3>Uncertainty about what is suitable</h3><p>Solar, inverter and battery terms can be confusing. Customers want clear options, explained in plain language, before they commit.</p></article>
+    </div>
+  </div>
+</section>
 
-    <!-- ============ HERO ============ -->
-    <section class="hero" id="top" aria-labelledby="hero-title">
-      <div class="hero__media">
-        <img
-          src="assets/solar-hero-1280.jpg"
-          srcset="assets/solar-hero-800.jpg 800w, assets/solar-hero-1280.jpg 1280w, assets/solar-hero-1800.jpg 1800w"
-          sizes="(min-width: 900px) 64vw, 100vw"
-          width="1800" height="1200"
-          fetchpriority="high"
-          alt="Two installers in hard hats and high-visibility vests fixing solar panels to mounting rails on a metal roof">
-      </div>
+<section class="section section--blueprint" id="solutions" aria-labelledby="solutions-title">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="tag-mono">Solutions</p>
+      <h2 id="solutions-title">Energy options for homes, businesses and continuity.</h2>
+    </div>
+    <div class="solutions">
+      <article class="sol" data-reveal>
+        <svg viewBox="0 0 120 72" aria-hidden="true"><path d="M14 66V34L60 8l46 26v32z"/><path d="M28 30l40-22 26 14"/><path d="M50 66V46h20v20"/></svg>
+        <p class="tag-mono">Residential</p><h3>Solar and backup power for households.</h3>
+        <p>Every home uses electricity differently. Explore options that reflect how your household lives and what you want to keep running.</p>
+        <ul class="ticks"><li>What matters most during an outage</li><li>Roof space, orientation and shading</li><li>Budget, and the option to phase a project</li></ul>
+        <a class="arrow" href="#quote" data-requirement="Residential">Request a residential quote</a>
+      </article>
+      <article class="sol" data-reveal style="--d:.06s">
+        <svg viewBox="0 0 120 72" aria-hidden="true"><path d="M10 66V26h40v40M50 66V14h60v52"/><path d="M62 26h12M86 26h12M62 40h12M86 40h12M62 54h12M86 54h12M20 38h20M20 50h20"/></svg>
+        <p class="tag-mono">Commercial</p><h3>Solutions for how your business operates.</h3>
+        <p>A shop, a farm and a workshop have different priorities. Planning starts with when you need power most and what an interruption costs you.</p>
+        <ul class="ticks"><li>Operating hours and critical equipment</li><li>Available roof or ground space</li><li>Plans for growth or additional sites</li></ul>
+        <a class="arrow" href="#quote" data-requirement="Commercial">Request a commercial quote</a>
+      </article>
+      <article class="sol sol--feature" data-reveal style="--d:.12s">
+        <svg viewBox="0 0 120 72" aria-hidden="true"><rect x="12" y="18" width="80" height="40" rx="5"/><path d="M92 30h10v16H92M26 30h14M26 46h40"/><path d="M56 22L46 38h8l-2 12 12-18h-8z" class="fill"/></svg>
+        <p class="tag-mono">Backup power</p><h3>Inverter and battery options for outages.</h3>
+        <p>If outages are the main problem, start with the essentials: which circuits and appliances need to stay on, and for how long.</p>
+        <ul class="ticks"><li>Which loads are essential</li><li>Whether solar is added now or later</li><li>Space, ventilation and safe installation</li></ul>
+        <a class="arrow" href="#calculator">Use the backup calculator</a>
+      </article>
+    </div>
+  </div>
+</section>
 
-      <div class="container hero__inner">
-        <div class="hero__copy">
-          <p class="eyebrow eyebrow--light">Solar &middot; Backup power &middot; Electrical solutions</p>
-          <h1 id="hero-title">Reliable Energy. <span class="hero__accent">Designed Around Your Needs.</span></h1>
-          <p class="hero__lead">Explore solar and backup power solutions designed around your property, energy requirements and budget.</p>
-          <div class="hero__actions">
-            <a class="btn btn--primary" href="#quote">Request a Quote</a>
-            <a class="btn btn--ghost" href="#solutions">Explore Our Solutions</a>
+<section class="section" id="calculator" aria-labelledby="calc-title">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="tag-mono">Backup calculator</p>
+      <h2 id="calc-title">What must stay on?</h2>
+      <p class="lead">Choose what you'd keep running in an outage and for how long. The calculator estimates the inverter, battery and optional solar you'd need, and shows every assumption it uses.</p>
+    </div>
+    <div class="calc">
+      <form class="calc-in" id="calc-form" novalidate>
+        <fieldset class="panel">
+          <legend>Start from a typical setup</legend>
+          <div class="presets">
+            <button type="button" class="preset" data-preset="home" aria-pressed="true">Home essentials</button>
+            <button type="button" class="preset" data-preset="office" aria-pressed="false">Small office</button>
+            <button type="button" class="preset" data-preset="shop" aria-pressed="false">Shop</button>
+            <button type="button" class="preset" data-preset="clear" aria-pressed="false">Start empty</button>
           </div>
-          <p class="hero__paths">
-            <span>Looking for:</span>
-            <a href="#residential">Residential</a>
-            <a href="#commercial">Commercial</a>
-            <a href="#backup">Backup power</a>
-          </p>
-        </div>
-      </div>
-    </section>
-
-    <!-- ============ PROBLEM ============ -->
-    <section class="section problem" id="problem" aria-labelledby="problem-title">
-      <div class="container problem__grid">
-        <div class="problem__lead reveal">
-          <p class="eyebrow">The starting point</p>
-          <h2 id="problem-title">Most energy decisions start with a problem, not a product.</h2>
-          <p>Before choosing panels, inverters or batteries, most customers are trying to answer a simpler question: what do we need our power to do?</p>
-          <p class="problem__resolve">VoltEdge Energy is designed around that starting point. Understand the need first, then explore the options.</p>
-        </div>
-
-        <ol class="needs">
-          <li class="reveal">
-            <span class="needs__n" aria-hidden="true">01</span>
-            <div>
-              <h3>Power that can&rsquo;t be relied on</h3>
-              <p>Interruptions to supply affect work, study and household routines. Many customers begin by asking how to keep the essentials running.</p>
+        </fieldset>
+        <fieldset class="panel">
+          <legend>Appliances</legend>
+          <p class="panel-note">Tick what must stay on. Adjust how many, their running watts and the hours each runs during an outage.</p>
+          <div class="appl-head" aria-hidden="true"><span>On</span><span>Appliance</span><span>Qty</span><span>Watts</span><span>Hours</span><span></span></div>
+          <div class="appl-list" id="appl-list"></div>
+          <details class="add-custom">
+            <summary>Add another appliance</summary>
+            <div class="custom-row">
+              <div class="f"><label for="c-name">Name</label><input id="c-name" maxlength="40" placeholder="e.g. Water heater"></div>
+              <div class="f"><label for="c-watts">Watts</label><input id="c-watts" type="number" inputmode="numeric" min="1" max="20000" placeholder="500"></div>
+              <div class="f"><label for="c-hours">Hours</label><input id="c-hours" type="number" inputmode="decimal" min="0" max="24" step="0.5" placeholder="2"></div>
+              <button class="btn btn-line btn-sm" type="button" id="c-add">Add</button>
             </div>
-          </li>
-          <li class="reveal">
-            <span class="needs__n" aria-hidden="true">02</span>
-            <div>
-              <h3>A need for backup power</h3>
-              <p>Some properties need continuity during outages more than they need to generate large amounts of electricity. The answer depends on what has to stay on.</p>
-            </div>
-          </li>
-          <li class="reveal">
-            <span class="needs__n" aria-hidden="true">03</span>
-            <div>
-              <h3>Energy requirements for a home or business</h3>
-              <p>A household and a workshop use power very differently. Understanding daily use and future plans comes before choosing equipment.</p>
-            </div>
-          </li>
-          <li class="reveal">
-            <span class="needs__n" aria-hidden="true">04</span>
-            <div>
-              <h3>Uncertainty about what is suitable</h3>
-              <p>Solar, inverter and battery terms can be confusing. Customers often want clear options, explained in plain language, before they commit.</p>
-            </div>
-          </li>
-        </ol>
-      </div>
-    </section>
-
-    <!-- ============ SOLUTIONS ============ -->
-    <section class="section solutions" id="solutions" aria-labelledby="solutions-title">
-      <div class="container">
-        <div class="section__head reveal">
-          <p class="eyebrow">Solutions</p>
-          <h2 id="solutions-title">Energy options for homes, businesses and continuity.</h2>
-        </div>
-
-        <!-- Residential -->
-        <article class="solution reveal" id="residential">
-          <figure class="solution__media">
-            <!-- ASSET NEEDED: replace this illustration with a residential rooftop solar photograph
-                 (see README, "Assets still needed"). -->
-            <svg class="solution__art" viewBox="0 0 612 408" role="presentation" aria-hidden="true" focusable="false" preserveAspectRatio="xMidYMid slice">
-              <defs>
-                <clipPath id="roof-clip"><polygon points="128,218 232,116 380,116 484,218"/></clipPath>
-              </defs>
-              <rect width="612" height="408" fill="#DDE8DE"/>
-              <circle cx="506" cy="82" r="30" fill="#E8A93A"/>
-              <g stroke="#E8A93A" stroke-width="4" stroke-linecap="round">
-                <path d="M506 30v10M506 124v10M454 82h10M548 82h10M469 45l7 7M536 112l7 7M543 45l-7 7M476 112l-7 7"/>
-              </g>
-              <rect y="330" width="612" height="78" fill="#C3D5C5"/>
-              <rect x="150" y="214" width="304" height="124" fill="#FBF9F4"/>
-              <polygon points="116,222 232,106 380,106 496,222" fill="#1C4B37"/>
-              <g clip-path="url(#roof-clip)">
-                <rect x="120" y="110" width="372" height="112" fill="#102A1E"/>
-                <g stroke="#3D7A5B" stroke-width="2">
-                  <path d="M186 110v112M240 110v112M294 110v112M348 110v112M402 110v112M456 110v112"/>
-                  <path d="M120 152h372M120 188h372"/>
-                </g>
-              </g>
-              <polygon points="128,218 232,116 380,116 484,218" fill="none" stroke="#E8A93A" stroke-width="3" stroke-linejoin="round"/>
-              <rect x="278" y="262" width="48" height="76" fill="#E8A93A"/>
-              <rect x="180" y="248" width="56" height="46" fill="#CFE0D2"/>
-              <rect x="368" y="248" width="56" height="46" fill="#CFE0D2"/>
-              <path d="M180 271h56M208 248v46M368 271h56M396 248v46" stroke="#FBF9F4" stroke-width="3"/>
-            </svg>
-          </figure>
-          <div class="solution__body">
-            <p class="solution__tag">Residential energy</p>
-            <h3>Solar and backup power options for households.</h3>
-            <p>Every home uses electricity differently. Explore options that reflect how your household lives, what you want to keep running and how your property is set up.</p>
-            <ul class="ticks">
-              <li>What matters most during an outage</li>
-              <li>Roof space, orientation and shading</li>
-              <li>Budget, and the option to phase a project</li>
-            </ul>
-            <a class="link-cta" href="#quote" data-prefill="residential">Request a residential quote <svg width="18" height="18" aria-hidden="true" focusable="false"><use href="#i-arrow"/></svg></a>
-          </div>
-        </article>
-
-        <!-- Commercial -->
-        <article class="solution solution--flip reveal" id="commercial">
-          <figure class="solution__media">
-            <img src="assets/solar-commercial-array.jpg" width="612" height="408" loading="lazy"
-                 alt="Rows of solar panels covering a large rooftop under a clear sky">
-          </figure>
-          <div class="solution__body">
-            <p class="solution__tag">Commercial energy</p>
-            <h3>Solutions for businesses with different operational requirements.</h3>
-            <p>A shop, a farm and a workshop all have different priorities. Commercial energy planning starts with how your business operates, when it needs power most and what an interruption means for you.</p>
-            <ul class="ticks">
-              <li>Operating hours and critical equipment</li>
-              <li>Available roof or ground space</li>
-              <li>Plans for growth or additional sites</li>
-            </ul>
-            <a class="link-cta" href="#quote" data-prefill="commercial">Request a commercial quote <svg width="18" height="18" aria-hidden="true" focusable="false"><use href="#i-arrow"/></svg></a>
-          </div>
-        </article>
-
-        <!-- Backup -->
-        <article class="solution reveal" id="backup">
-          <figure class="solution__media">
-            <img src="assets/solar-inverter-wiring.jpg" width="612" height="407" loading="lazy"
-                 alt="A technician in a hard hat connecting cabling to an inverter mounted on an exterior wall">
-          </figure>
-          <div class="solution__body">
-            <p class="solution__tag">Backup power</p>
-            <h3>Inverter and battery options for continuity during outages.</h3>
-            <p>If outages are the main problem, the conversation starts with essentials: which circuits and appliances need to stay on, and for how long. A backup system can then be shaped around those priorities.</p>
-            <ul class="ticks">
-              <li>Which loads are essential</li>
-              <li>Whether solar is added now or later</li>
-              <li>Space, ventilation and safe installation</li>
-            </ul>
-            <a class="link-cta" href="#quote" data-prefill="backup">Discuss backup power <svg width="18" height="18" aria-hidden="true" focusable="false"><use href="#i-arrow"/></svg></a>
-          </div>
-        </article>
-      </div>
-    </section>
-
-    <!-- ============ SERVICES ============ -->
-    <section class="section services" id="services" aria-labelledby="services-title">
-      <div class="container services__grid">
-        <div class="services__intro reveal">
-          <p class="eyebrow eyebrow--light">Services</p>
-          <h2 id="services-title">Support at each stage of an energy project.</h2>
-          <p>From the first conversation to life after installation, these are the areas a good provider should be able to talk you through.</p>
-        </div>
-
-        <ul class="service-list">
-          <li class="reveal">
-            <h3>Energy assessment</h3>
-            <p>Understanding how your property uses power, what must stay on during outages and what your budget allows.</p>
-          </li>
-          <li class="reveal">
-            <h3>System design</h3>
-            <p>Matching solar, inverter and battery options to those requirements, explained in plain language.</p>
-          </li>
-          <li class="reveal">
-            <h3>Installation planning</h3>
-            <p>Scheduling, access, safe working practice and electrical considerations, discussed before work begins.</p>
-          </li>
-          <li class="reveal">
-            <h3>Maintenance and support</h3>
-            <p>A conversation about aftercare and servicing arrangements, so you know what to expect once the system is running.</p>
-          </li>
-        </ul>
-      </div>
-    </section>
-
-    <!-- ============ APPROACH ============ -->
-    <section class="section approach" id="approach" aria-labelledby="approach-title">
-      <div class="container">
-        <div class="section__head reveal">
-          <p class="eyebrow">Our approach</p>
-          <h2 id="approach-title">Four steps from first question to a clear quotation.</h2>
-        </div>
-
-        <ol class="steps">
-          <li class="reveal">
-            <span class="steps__n" aria-hidden="true">1</span>
-            <h3>Tell us about your energy requirements</h3>
-            <p>Share what you want to power, how you use energy and what is causing difficulty today.</p>
-          </li>
-          <li class="reveal">
-            <span class="steps__n" aria-hidden="true">2</span>
-            <h3>Discuss the property&rsquo;s needs and available options</h3>
-            <p>We talk through the property, your priorities and the options that could suit them.</p>
-          </li>
-          <li class="reveal">
-            <span class="steps__n" aria-hidden="true">3</span>
-            <h3>Receive a tailored quotation</h3>
-            <p>A proposal based on what you told us, with what is included set out clearly.</p>
-          </li>
-          <li class="reveal">
-            <span class="steps__n" aria-hidden="true">4</span>
-            <h3>Plan the next steps if you choose to proceed</h3>
-            <p>If the quotation suits you, timing and installation planning are agreed together.</p>
-          </li>
-        </ol>
-
-        <p class="approach__cta reveal"><a class="link-cta" href="#quote">Start with the quotation request <svg width="18" height="18" aria-hidden="true" focusable="false"><use href="#i-arrow"/></svg></a></p>
-      </div>
-    </section>
-
-    <!-- ============ PROJECTS ============ -->
-    <section class="section projects" id="projects" aria-labelledby="projects-title">
-      <div class="container">
-        <div class="section__head reveal">
-          <p class="eyebrow eyebrow--light">Projects</p>
-          <h2 id="projects-title">Illustrative project gallery.</h2>
-          <p>These concept visuals show the kinds of work a solar and electrical company handles. They are illustrations, not completed projects for named clients.</p>
-        </div>
-
-        <div class="gallery" role="region" aria-label="Illustrative project gallery" tabindex="0">
-          <figure class="tile">
-            <div class="tile__img">
-              <img src="assets/solar-install-detail.jpg" width="600" height="750" loading="lazy"
-                   alt="An installer in a high-visibility vest using a drill to fix a solar panel to a mounting rail">
-              <span class="tile__badge">Illustrative concept</span>
-            </div>
-            <figcaption>
-              <span class="tile__n">01</span>
-              <strong>Rooftop installation in progress</strong>
-              <span>Fixing solar modules to mounting rails on a metal roof.</span>
-            </figcaption>
-          </figure>
-
-          <figure class="tile">
-            <div class="tile__img">
-              <img src="assets/solar-team-planning.jpg" width="800" height="600" loading="lazy" class="pos-team"
-                   alt="Two installers on a rooftop beside a laptop, reviewing work among rows of solar panels">
-              <span class="tile__badge">Illustrative concept</span>
-            </div>
-            <figcaption>
-              <span class="tile__n">02</span>
-              <strong>Installation planning on site</strong>
-              <span>Reviewing layout and equipment alongside the installation team.</span>
-            </figcaption>
-          </figure>
-
-          <figure class="tile">
-            <div class="tile__img">
-              <img src="assets/solar-panel-detail.jpg" width="612" height="459" loading="lazy"
-                   alt="Close-up of the surface of a solar panel showing individual cells">
-              <span class="tile__badge">Illustrative concept</span>
-            </div>
-            <figcaption>
-              <span class="tile__n">03</span>
-              <strong>Solar module detail</strong>
-              <span>A close view of the cells that convert sunlight into electricity.</span>
-            </figcaption>
-          </figure>
-        </div>
-      </div>
-    </section>
-
-    <!-- ============ TRUST / DECISION SUPPORT ============ -->
-    <section class="section trust" id="trust" aria-labelledby="trust-title">
-      <div class="container trust__grid">
-        <div class="trust__intro reveal">
-          <p class="eyebrow">Choosing a provider</p>
-          <h2 id="trust-title">What to look for when choosing a solar provider.</h2>
-          <p>Whoever you decide to work with, these are the questions worth asking. They are criteria for you to weigh up, not promises.</p>
-        </div>
-
-        <ul class="criteria">
-          <li class="reveal">
-            <h3>A clear picture of your real energy needs</h3>
-            <p class="criteria__ask"><span>Ask</span> How will you work out what my property actually uses?</p>
-          </li>
-          <li class="reveal">
-            <h3>Equipment suited to your requirements</h3>
-            <p class="criteria__ask"><span>Ask</span> Why is this equipment right for my needs, rather than simply available?</p>
-          </li>
-          <li class="reveal">
-            <h3>Installation quality and electrical safety</h3>
-            <p class="criteria__ask"><span>Ask</span> Who carries out the installation, and how is the work checked?</p>
-          </li>
-          <li class="reveal">
-            <h3>Clear quotation terms</h3>
-            <p class="criteria__ask"><span>Ask</span> What is included, what is not, and what could change the price?</p>
-          </li>
-          <li class="reveal">
-            <h3>After-sales support and maintenance</h3>
-            <p class="criteria__ask"><span>Ask</span> What happens if something needs attention after installation?</p>
-          </li>
-        </ul>
-      </div>
-    </section>
-
-    <!-- ============ FAQ ============ -->
-    <section class="section faqs" id="faqs" aria-labelledby="faqs-title">
-      <div class="container faqs__grid">
-        <div class="faqs__intro reveal">
-          <p class="eyebrow">FAQs</p>
-          <h2 id="faqs-title">Questions customers often ask.</h2>
-          <p>Short, plain answers. Every property is different, so a proper assessment always comes before a recommendation.</p>
-        </div>
-
-        <div class="faq-list">
-          <details class="faq">
-            <summary>How is a suitable solar system determined?</summary>
-            <div class="faq__a">
-              <p>It starts with how your property uses electricity: which appliances or equipment matter most, when you use them and what you want to achieve, such as reducing reliance on the grid or keeping essentials running during outages. Roof or ground space, shading and budget are considered alongside this. A proper assessment is needed before any system can be recommended.</p>
-            </div>
+            <p class="err" id="c-err" hidden></p>
           </details>
-          <details class="faq">
-            <summary>What is the difference between solar panels and backup batteries?</summary>
-            <div class="faq__a">
-              <p>Solar panels generate electricity when the sun is shining. Batteries store electrical energy so it can be used later, for example during an outage or in the evening. Some systems use panels alone, some use batteries with an inverter, and some combine them. Which combination suits you depends on your needs.</p>
-            </div>
-          </details>
-          <details class="faq">
-            <summary>What information is needed for a quotation?</summary>
-            <div class="faq__a">
-              <p>Typically: whether the property is residential or commercial, what you want to power or protect, a rough idea of how you use electricity (an electricity bill helps if you have one), the type and condition of the roof or available space, and any budget or timing considerations. If you are unsure about some of these, say so. You can still start the conversation.</p>
-            </div>
-          </details>
-          <details class="faq">
-            <summary>Are residential and commercial requirements different?</summary>
-            <div class="faq__a">
-              <p>Often, yes. Commercial properties can have different operating hours, larger or more varied loads, and different consequences when power is interrupted. Residential projects usually focus on household routines and comfort. That is why the enquiry form asks which one applies.</p>
-            </div>
-          </details>
-          <details class="faq">
-            <summary>How is installation planned, and what about maintenance?</summary>
-            <div class="faq__a">
-              <p>Once a quotation is accepted, installation is planned around the property, access and equipment availability. Maintenance needs vary from system to system, so it is worth discussing aftercare and servicing arrangements before you decide, not after.</p>
-            </div>
-          </details>
+        </fieldset>
+        <fieldset class="panel">
+          <legend>Outage and battery</legend>
+          <div class="row-2">
+            <div class="f"><label for="outage">Outage to cover (hours)</label><input id="outage" type="number" inputmode="decimal" min="0.5" max="24" step="0.5" value="8"></div>
+            <div class="f"><span class="flabel" id="chem-label">Battery type</span>
+              <div class="seg" role="radiogroup" aria-labelledby="chem-label">
+                <label><input type="radio" name="chem" value="lithium" checked><span>Lithium</span></label>
+                <label><input type="radio" name="chem" value="leadacid"><span>Lead-acid</span></label>
+              </div></div>
+          </div>
+          <label class="switch"><input type="checkbox" id="solar-on"><span>Add solar to recharge the battery each day</span></label>
+          <div class="f solar-psh" id="solar-psh-wrap" hidden><label for="psh">Peak sun hours per day</label><input id="psh" type="number" inputmode="decimal" min="2" max="8" step="0.5" value="5"><p class="hint">A planning figure; 5 is a common starting point. A site survey measures yours.</p></div>
+        </fieldset>
+      </form>
+
+      <div class="calc-out">
+        <div class="readout" id="readout">
+          <p class="tag-mono">Estimate</p>
+          <div class="metrics">
+            <div class="metric"><span class="m-k">Peak load</span><span class="m-v" id="m-peak">0 W</span></div>
+            <div class="metric"><span class="m-k">Energy per outage</span><span class="m-v" id="m-energy">0 kWh</span></div>
+            <div class="metric metric--hi"><span class="m-k">Inverter</span><span class="m-v" id="m-inverter">–</span><span class="m-s" id="m-inverter-s"></span></div>
+            <div class="metric metric--hi"><span class="m-k">Battery</span><span class="m-v" id="m-battery">–</span><span class="m-s" id="m-battery-s"></span></div>
+            <div class="metric" id="m-solar-wrap" hidden><span class="m-k">Solar</span><span class="m-v" id="m-solar">–</span><span class="m-s" id="m-solar-s"></span></div>
+          </div>
+          <div class="loadbar" aria-hidden="true"><div class="lb-track"><div class="lb-fill" id="lb-fill"></div><span class="lb-mark"></span></div><p class="lb-cap" id="lb-cap">Inverter loading</p></div>
+          <svg class="out-schem" id="out-schem" viewBox="0 0 400 150" aria-hidden="true">
+            <g class="o-wires"><path d="M70 40h70M210 75h50M175 110v20h-90"/></g>
+            <g class="o-current"><path d="M70 40h70M210 75h50M175 110v20h-90"/></g>
+            <g class="o-node o-pv" id="o-pv"><path d="M10 26l50-8 8 30-50 8z"/><text x="10" y="76" id="o-pv-t">PV –</text></g>
+            <g class="o-node"><rect x="140" y="40" width="70" height="70" rx="6"/><text x="146" y="62">INVERTER</text><text x="146" y="82" class="big" id="o-inv-t">–</text></g>
+            <g class="o-node"><rect x="260" y="50" width="130" height="50" rx="6"/><text x="270" y="70">LOADS</text><text x="270" y="90" class="big" id="o-load-t">0 W</text></g>
+            <g class="o-node"><rect x="20" y="114" width="64" height="32" rx="4"/><text x="28" y="134" id="o-bat-t">–</text></g>
+          </svg>
+          <ul class="warnings" id="warnings"></ul>
+          <button class="btn btn-volt btn-block" type="button" id="send-estimate">Send this estimate with a quote request</button>
         </div>
-      </div>
-    </section>
-
-    <!-- ============ FINAL CONVERSION ============ -->
-    <section class="section quote" id="quote" aria-labelledby="quote-title">
-      <div class="container quote__grid">
-        <div class="quote__intro reveal">
-          <p class="eyebrow eyebrow--light">Request a quote</p>
-          <h2 id="quote-title">Let&rsquo;s Find the Right Energy Solution for Your Property.</h2>
-          <p>Tell us what you want to power or protect. The more you share, the easier it is to point you toward suitable options.</p>
-          <p class="quote__helps">Helpful to include</p>
-          <ul class="quote__list">
-            <li>Whether it is a home or a business</li>
-            <li>What you want to keep running</li>
-            <li>Anything that is causing problems today</li>
-          </ul>
-          <p class="quote__alt" id="quote-alt" hidden></p>
-        </div>
-
-        <form class="form reveal" id="quote-form" novalidate>
-          <div class="form__demo" id="demo-note">
-            <strong>Demonstration form.</strong> This is a concept site, so nothing you enter here is sent or stored.
-          </div>
-
-          <div class="field">
-            <label for="f-name">Your name</label>
-            <input id="f-name" name="name" type="text" autocomplete="name" required aria-describedby="e-name">
-            <p class="field__error" id="e-name" aria-live="polite"></p>
-          </div>
-
-          <fieldset class="field" aria-describedby="e-type">
-            <legend>This enquiry is for</legend>
-            <div class="choices">
-              <label class="choice"><input type="radio" name="type" value="Residential"><span>Residential</span></label>
-              <label class="choice"><input type="radio" name="type" value="Commercial"><span>Commercial</span></label>
-            </div>
-            <p class="field__error" id="e-type" aria-live="polite"></p>
-          </fieldset>
-
-          <div class="field">
-            <label for="f-need">Main energy requirement</label>
-            <select id="f-need" name="need" required aria-describedby="e-need">
-              <option value="">Choose one</option>
-              <option>Backup power during outages</option>
-              <option>Reduce reliance on grid supply</option>
-              <option>Power for a new or extended property</option>
-              <option>Not sure yet, I need guidance</option>
-            </select>
-            <p class="field__error" id="e-need" aria-live="polite"></p>
-          </div>
-
-          <fieldset class="field" aria-describedby="e-method">
-            <legend>Preferred contact method</legend>
-            <div class="choices choices--3">
-              <label class="choice"><input type="radio" name="method" value="Phone call"><span>Phone call</span></label>
-              <label class="choice"><input type="radio" name="method" value="WhatsApp"><span>WhatsApp</span></label>
-              <label class="choice"><input type="radio" name="method" value="Email"><span>Email</span></label>
-            </div>
-            <p class="field__error" id="e-method" aria-live="polite"></p>
-          </fieldset>
-
-          <div class="field">
-            <label for="f-contact" id="l-contact">Phone, WhatsApp or email</label>
-            <input id="f-contact" name="contact" type="text" inputmode="text" autocomplete="off" required aria-describedby="e-contact">
-            <p class="field__error" id="e-contact" aria-live="polite"></p>
-          </div>
-
-          <div class="field">
-            <label for="f-details">Tell us about the property or project <span class="optional">(optional)</span></label>
-            <textarea id="f-details" name="details" rows="4"></textarea>
-          </div>
-
-          <!-- Honeypot for when a real form service is connected -->
-          <div class="hp" aria-hidden="true"><label>Leave this empty <input type="text" name="_gotcha" tabindex="-1" autocomplete="off"></label></div>
-
-          <button class="btn btn--primary btn--block" type="submit" id="submit-btn">Request a Quote</button>
-          <div class="form__status" id="form-status" role="status" aria-live="polite" tabindex="-1"></div>
-        </form>
-      </div>
-    </section>
-  </main>
-
-  <!-- ============ FOOTER ============ -->
-  <footer class="site-footer">
-    <div class="container footer__grid">
-      <div class="footer__brand">
-        <a class="wordmark wordmark--footer" href="#top" aria-label="VoltEdge Energy, back to top">
-          <svg class="wordmark__mark" width="36" height="36" aria-hidden="true" focusable="false"><use href="#ve-mark"/></svg>
-          <span class="wordmark__text">VoltEdge<small>Energy</small></span>
-        </a>
-        <p>A fictional solar, backup power and electrical solutions brand, created to demonstrate how a service website can guide visitors toward a quotation request.</p>
-      </div>
-
-      <nav aria-label="Footer">
-        <h2 class="footer__h">Explore</h2>
-        <ul class="footer__links">
-          <li><a href="#solutions">Solutions</a></li>
-          <li><a href="#services">Services</a></li>
-          <li><a href="#approach">Our approach</a></li>
-          <li><a href="#projects">Projects</a></li>
-          <li><a href="#faqs">FAQs</a></li>
-          <li><a href="#quote">Request a Quote</a></li>
-        </ul>
-      </nav>
-
-      <div>
-        <h2 class="footer__h">Contact</h2>
-        <ul class="footer__links" id="footer-contact">
-          <li class="footer__placeholder">Contact details are not shown on this concept website.</li>
-        </ul>
+        <details class="assumptions" open>
+          <summary>Assumptions used</summary>
+          <ul id="assumptions"></ul>
+          <p class="disclaimer">This is an estimate to start a conversation, not a design. Real sizing needs a site assessment by a qualified installer: cable runs, surge ratings, wiring and local regulations all matter.</p>
+        </details>
+        <p class="sr-only" id="calc-live" aria-live="polite"></p>
       </div>
     </div>
+  </div>
+</section>
 
-    <div class="container footer__bottom">
-      <p>Concept website designed by <a href="https://poppedcalf.github.io/Local-Edge/" target="_blank" rel="noopener noreferrer">Local Edge</a> for portfolio demonstration. VoltEdge Energy is not a registered business.</p>
-      <p>&copy; <span id="year">2026</span> Local Edge</p>
+<section class="section section--blueprint" id="services" aria-labelledby="services-title">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="tag-mono">Services</p>
+      <h2 id="services-title">Support at each stage of an energy project.</h2>
     </div>
-  </footer>
+    <div class="services">
+      <article class="svc" data-reveal><span class="num">A</span><h3>Energy assessment</h3><p>Understanding how your property uses power, what must stay on during outages and what your budget allows.</p></article>
+      <article class="svc" data-reveal style="--d:.06s"><span class="num">B</span><h3>System design</h3><p>Matching solar, inverter and battery options to those requirements, explained in plain language.</p></article>
+      <article class="svc" data-reveal style="--d:.12s"><span class="num">C</span><h3>Installation planning</h3><p>Scheduling, access, safe working practice and electrical considerations, discussed before work begins.</p></article>
+      <article class="svc" data-reveal style="--d:.18s"><span class="num">D</span><h3>Maintenance and support</h3><p>A clear conversation about aftercare and servicing, so you know what to expect once the system is running.</p></article>
+    </div>
+  </div>
+</section>
 
-  <script src="script.js"></script>
+<section class="section" id="approach" aria-labelledby="approach-title">
+  <div class="wrap two-col">
+    <div>
+      <p class="tag-mono">Our approach</p>
+      <h2 id="approach-title">Four steps from first question to a clear quotation.</h2>
+    </div>
+    <ol class="steps">
+      <li><span class="step-n">1</span><div><h3>Tell us about your energy requirements</h3><p>Share what you want to power, how you use energy and what is causing difficulty today.</p></div></li>
+      <li><span class="step-n">2</span><div><h3>Discuss the property and the options</h3><p>We talk through the property, your priorities and the options that could suit them.</p></div></li>
+      <li><span class="step-n">3</span><div><h3>Receive a tailored quotation</h3><p>A proposal based on what you told us, with what is included set out clearly.</p></div></li>
+      <li><span class="step-n">4</span><div><h3>Plan the next steps if you proceed</h3><p>If the quotation suits you, timing and installation planning are agreed together.</p></div></li>
+    </ol>
+  </div>
+</section>
+
+<section class="section section--blueprint" id="choosing" aria-labelledby="choosing-title">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="tag-mono">Choosing a provider</p>
+      <h2 id="choosing-title">What to look for, whoever you choose.</h2>
+      <p class="lead">These are questions worth asking any installer. They are criteria for you to weigh up, not promises.</p>
+    </div>
+    <div class="criteria">
+      <div class="crit"><h3>A clear picture of your real needs</h3><p><span class="ask">Ask</span> How will you work out what my property actually uses?</p></div>
+      <div class="crit"><h3>Equipment suited to your requirements</h3><p><span class="ask">Ask</span> Why is this equipment right for my needs, rather than simply available?</p></div>
+      <div class="crit"><h3>Installation quality and electrical safety</h3><p><span class="ask">Ask</span> Who carries out the installation, and how is the work checked?</p></div>
+      <div class="crit"><h3>Clear quotation terms</h3><p><span class="ask">Ask</span> What is included, what is not, and what could change the price?</p></div>
+      <div class="crit"><h3>After-sales support</h3><p><span class="ask">Ask</span> What happens if something needs attention after installation?</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="faq" aria-labelledby="faq-title">
+  <div class="wrap narrow">
+    <p class="tag-mono">FAQs</p>
+    <h2 id="faq-title">Questions customers often ask.</h2>
+    <div class="faq">
+      <details><summary>How is a suitable solar system determined?</summary><p>It starts with how your property uses electricity: which appliances matter most, when you use them and what you want to achieve. Roof or ground space, shading and budget are considered alongside this. A proper assessment is needed before any system can be recommended.</p></details>
+      <details><summary>What is the difference between solar panels and backup batteries?</summary><p>Solar panels generate electricity when the sun is shining. Batteries store energy so it can be used later, for example during an outage or in the evening. Some systems use panels alone, some use batteries with an inverter, and some combine them.</p></details>
+      <details><summary>What information is needed for a quotation?</summary><p>Whether the property is residential or commercial, what you want to power or protect, a rough idea of your electricity use (a bill helps), the roof or available space, and any budget or timing considerations. If you're unsure about some of these, you can still start the conversation.</p></details>
+      <details><summary>How accurate is the backup calculator?</summary><p>It is a planning estimate using the stated assumptions. Real appliances vary, motors draw start-up surges and installations differ, so a site assessment always comes before a recommendation.</p></details>
+      <details><summary>How is installation planned, and what about maintenance?</summary><p>Once a quotation is accepted, installation is planned around the property, access and equipment availability. Maintenance needs vary, so discuss aftercare and servicing before you decide, not after.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="section section--blueprint" id="quote" aria-labelledby="quote-title">
+  <div class="wrap quote-grid">
+    <div>
+      <p class="tag-mono">Request a quote</p>
+      <h2 id="quote-title">Let's find the right energy solution for your property.</h2>
+      <p class="lead">Tell us what you want to power or protect. The more you share, the easier it is to point you toward suitable options.</p>
+      <div class="demo-note" role="note"><strong>Demonstration form.</strong> VoltEdge is fictional. The form prepares your request on screen but never sends or stores it.</div>
+    </div>
+    <div>
+      <form class="quote" id="quote-form" novalidate>
+        <div class="err-summary" id="err-summary" tabindex="-1" hidden></div>
+        <div class="field"><label for="q-name">Your name <span class="req">(required)</span></label><input id="q-name" name="name" autocomplete="name" required aria-describedby="q-name-err"><p class="err" id="q-name-err" hidden></p></div>
+        <div class="field"><span class="flabel" id="q-for-label">This enquiry is for</span>
+          <div class="seg" role="radiogroup" aria-labelledby="q-for-label"><label><input type="radio" name="for" value="Residential" checked><span>Residential</span></label><label><input type="radio" name="for" value="Commercial"><span>Commercial</span></label></div></div>
+        <div class="field"><label for="q-need">Main energy requirement</label>
+          <select id="q-need" name="need"><option>Backup power during outages</option><option>Reduce reliance on grid supply</option><option>Power for a new or extended property</option><option>Not sure yet, I need guidance</option></select></div>
+        <div class="field"><label for="q-contact">Phone or email <span class="req">(required)</span></label><input id="q-contact" name="contact" autocomplete="email" required aria-describedby="q-contact-hint q-contact-err"><p class="hint" id="q-contact-hint">For example name@example.com or a number with country code.</p><p class="err" id="q-contact-err" hidden></p></div>
+        <div class="field"><label for="q-msg">Tell us about the property or project</label><textarea id="q-msg" name="message" rows="3"></textarea></div>
+        <label class="switch switch--light"><input type="checkbox" id="q-attach" checked><span>Include my calculator estimate</span></label>
+        <p class="attach-preview" id="attach-preview"></p>
+        <button class="btn btn-volt btn-block" type="submit">Prepare my request</button>
+      </form>
+      <div class="demo-panel" id="demo-panel" hidden tabindex="-1" aria-labelledby="demo-title">
+        <p class="tag-mono">Demonstration only</p>
+        <h3 id="demo-title">Your request is ready, but it has not been sent.</h3>
+        <p>On a live website this would reach the company's inbox or WhatsApp. VoltEdge is fictional, so nothing was sent or stored.</p>
+        <pre class="msg" id="demo-msg"></pre>
+        <button class="btn btn-line" type="button" id="demo-edit">Edit the request</button>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="site-foot">
+  <div class="wrap foot-grid">
+    <div>
+      <p class="brand-word brand-word--foot">VoltEdge<small>Energy</small></p>
+      <p class="foot-note">A fictional solar, backup power and electrical solutions brand, created by Local Edge to demonstrate how a service website can guide visitors toward a quotation request. VoltEdge Energy is not a registered business, and no quotes or installations are offered.</p>
+    </div>
+    <div>
+      <p class="foot-k">About this concept</p>
+      <p class="foot-note">All diagrams are original artwork by Local Edge; no photographs are used. Fonts: Space Grotesk, JetBrains Mono and Atkinson Hyperlegible Next, used under the SIL Open Font License. The calculator is an illustrative estimate, not engineering advice.</p>
+      <p><a class="foot-link" href="https://local-edge.localedge.workers.dev/work/">Back to Local Edge work</a></p>
+    </div>
+  </div>
+  <div class="wrap foot-base"><p>Concept by Local Edge · Kariba, Zimbabwe · <span data-year>2026</span></p></div>
+</footer>
+<script src="assets/js/calc.js?v=1" defer></script>
+<script src="assets/js/main.js?v=1" defer></script>
 </body>
 </html>
